@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.iceboat.physics.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "EntityMixin",
+    "AbstractBoatMixin",
+    "ServerEntityMixin",
+    "ManagedBoatMixin",
+    "ManagedSeatMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

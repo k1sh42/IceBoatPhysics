@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "iceboatphysics",
+  "version": "0.1.0",
+  "name": "IceBoatPhysics",
+  "description": "Server-side native ice boat step-up and managed race seats.",
+  "environment": "server",
+  "mixins": [
+    "iceboatphysics.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "main": [
+      "dev.iceboat.physics.IceBoatMod"
+    ]
+  }
+}
