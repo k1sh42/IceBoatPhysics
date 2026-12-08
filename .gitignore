@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Minecraft development
+run/
+runs/
+logs/
+crash-reports/
+world/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Java
+*.class
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Local configuration
+local.properties
+.env
+.env.*
+*.jks
+*.keystore
