@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36033614/README.md)
 # IceBoatPhysics
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-26.3-559B45) ![Fabric](https://img.shields.io/badge/Loader-Fabric-D4C3A0) ![Environment](https://img.shields.io/badge/Environment-Server--side-blue) ![Version](https://img.shields.io/badge/Version-0.1.0%20Beta-orange)
